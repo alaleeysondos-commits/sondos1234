@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <aside class="login-aside">
+            <h2 class="aside-title">Try It For Free Today!</h2>
+            <p class="aside-text">No credit card Required · 30 Day Free Trial</p>
+        </aside>
+        <main class="login-main">
+            <div class="login-form">
+                <form id="signin-form" action="home_page.html" method="post" autocomplete="off">
+                    <h1 class="form-title">Welcome Back!</h1>
+
+                    <input type="text" name="user-name" id="u-name" placeholder="User name" class="input-field">
+
+                    <input type="password" name="user-pass" id="u-pass" placeholder="Password" class="input-field">
+
+                    <button type="submit" class="btn-submit">SIGN IN</button>
+                </form>
+            </div>
+            <footer class="login-footer">
+                <p>&copy; All rights reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- كود JavaScript للتحقق -->
+    <script>
+        const form = document.getElementById('signin-form');
+        const username = document.getElementById('u-name');
+        const password = document.getElementById('u-pass');
+
+        form.addEventListener('submit', function (e) {
+            if (username.value.trim() === "" || password.value.trim() === "") {
+                e.preventDefault(); // يمنع الإرسال
+                alert("⚠️ الرجاء إدخال اسم المستخدم وكلمة المرور.");
+            }
+        });
+    </script>
+</body>
+
+</html>
